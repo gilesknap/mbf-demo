@@ -6,6 +6,18 @@ Michael and I spent 20 minutes or so today trying out opening the Accelerator MB
 
 I made this repo to save our work and provide a demo.
 
+## How to Run
+
+To see the demo:
+
+```
+git clone git@github.com:gilesknap/mbf-demo.git
+cd mbf-demo
+./phoebus-launch.sh
+```
+
+Choose `Display Runtime` which will convert the root edl screen and display it.
+
 ## Issues Noted
 
 It was suprisingly good. But we noted the following issues:
@@ -20,19 +32,7 @@ It was suprisingly good. But we noted the following issues:
 - no scripts are working but we did not follow up on that
 - local symbols where not coverted (should be made into local PVs?)
 
-Appart from these issues, we were able to open the root edl screen and have it auto-convert and its children auto-convert as we followed the tree.
-
-## How to Run
-
-To see the demo:
-
-```
-git clone git@github.com:gilesknap/mbf-demo.git
-cd mbf-demo
-./phoebus-launch.sh
-```
-
-Choose `Display Runtime` which will convert the root edl screen and display it.
+Apart from these issues, we were able to open the root edl screen and have it auto-convert and its children auto-convert as we followed the tree.
 
 
 
