@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<display version="2.0.0">
+  <name>MBF Launcher</name>
+  <x>2094</x>
+  <y>285</y>
+  <width>240</width>
+  <height>192</height>
+  <background_color>
+    <color name="Canvas" red="200" green="200" blue="200">
+    </color>
+  </background_color>
+  <grid_step_x>8</grid_step_x>
+  <grid_step_y>8</grid_step_y>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>MBF Launcher</text>
+    <width>240</width>
+    <height>32</height>
+    <font>
+      <font family="Liberation Sans" style="REGULAR" size="18.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="DI title" red="198" green="181" blue="198">
+      </color>
+    </background_color>
+    <transparent>false</transparent>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/TMBF.bob</file>
+        <macros>
+          <device>TS-DI-TMBF-02</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>TS-TMBF</text>
+    <x>8</x>
+    <y>128</y>
+    <width>96</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/LMBF.bob</file>
+        <macros>
+          <device>TS-DI-LMBF-01</device>
+          <axis0>I</axis0>
+          <axis1>Q</axis1>
+          <axis01>IQ</axis01>
+          <mode>LMBF</mode>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>TS-LMBF</text>
+    <x>8</x>
+    <y>160</y>
+    <width>96</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/LMBF.bob</file>
+        <macros>
+          <device>SR23C-DI-LMBF-01</device>
+          <axis0>I</axis0>
+          <axis1>Q</axis1>
+          <axis01>IQ</axis01>
+          <mode>LMBF</mode>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>SR23C-LMBF</text>
+    <x>8</x>
+    <y>64</y>
+    <width>96</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>SR23C-DI-LMBF-01</device>
+          <axis0>I</axis0>
+          <axis1>Q</axis1>
+          <axis01>IQ</axis01>
+          <mode>LMBF</mode>
+          <axis>IQ</axis>
+          <adc_axis>I</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>IQ</text>
+    <x>144</x>
+    <y>64</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>TS-DI-LMBF-01</device>
+          <axis0>I</axis0>
+          <axis1>Q</axis1>
+          <axis01>IQ</axis01>
+          <mode>LMBF</mode>
+          <axis>IQ</axis>
+          <adc_axis>I</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>IQ</text>
+    <x>144</x>
+    <y>160</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>TS-DI-TMBF-02</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+          <axis>X</axis>
+          <adc_axis>X</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>X</text>
+    <x>112</x>
+    <y>128</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>System</text>
+    <x>8</x>
+    <y>40</y>
+    <width>96</width>
+    <height>16</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Disconn/Invalid" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>TS-DI-TMBF-02</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+          <axis>Y</axis>
+          <adc_axis>Y</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>Y</text>
+    <x>176</x>
+    <y>128</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Axes</text>
+    <x>112</x>
+    <y>40</y>
+    <width>120</width>
+    <height>16</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Disconn/Invalid" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/TMBF.bob</file>
+        <macros>
+          <device>SR23C-DI-TMBF-01</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>SR23C-TMBF</text>
+    <x>8</x>
+    <y>96</y>
+    <width>96</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>SR23C-DI-TMBF-01</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+          <axis>X</axis>
+          <adc_axis>X</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>X</text>
+    <x>112</x>
+    <y>96</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>mbf/overview.bob</file>
+        <macros>
+          <device>SR23C-DI-TMBF-01</device>
+          <axis0>X</axis0>
+          <axis1>Y</axis1>
+          <axis01>XY</axis01>
+          <mode>TMBF</mode>
+          <axis>Y</axis>
+          <adc_axis>Y</adc_axis>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>Y</text>
+    <x>176</x>
+    <y>96</y>
+    <width>56</width>
+    <height>24</height>
+    <font>
+      <font family="Liberation Sans" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color name="Related display" red="160" green="110" blue="60">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Button: On" red="187" green="187" blue="187">
+      </color>
+    </background_color>
+  </widget>
+</display>
